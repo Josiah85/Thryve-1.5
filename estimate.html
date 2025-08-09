@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free Estimate — Thryve Outdoor Services</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-grid">
+
+<header>
+  <div class="container header-inner">
+    <a class="logo-link" href="index.html"><img class="logo" src="assets/logo.png" alt="Thryve Outdoor Services logo"></a>
+    <div class="nav-right">
+      <nav class="menu" aria-label="Primary">
+        <a href="services.html">Services</a>
+        <a href="estimate.html">Free estimate</a>
+        <a href="about.html">About</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="socials" aria-label="Social">
+        <a href="https://facebook.com/thryveoutdoorservices" target="_blank" rel="noopener">FB</a>
+        <a href="https://instagram.com/thryveoutdoorservices" target="_blank" rel="noopener">IG</a>
+        <a href="https://g.page/r/COLLECT_GOOGLE_PROFILE" target="_blank" rel="noopener">Google</a>
+        <a href="https://yelp.com/biz/thryve-outdoor-services" target="_blank" rel="noopener">Yelp</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-media" aria-hidden="true">
+      <video autoplay loop muted playsinline poster="assets/hero-fallback.jpg">
+        <source src="assets/hero.webm" type="video/webm" />
+        <source src="assets/hero.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="veil"></div>
+    <div class="container content">
+      <div class="eyebrow">Free Estimate</div>
+      <h1>Get a fast, no‑obligation estimate.</h1>
+      <p class="sub">Tell us what you need and we’ll follow up within one business day.</p>
+      
+    </div>
+  </section>
+  
+<section>
+  <div class="container grid cols-2">
+    <div>
+      <h2 class="section-title">Request a Free Estimate</h2>
+      <p>Tell us about your property and which services you’re interested in. We’ll follow up within one business day.</p>
+    </div>
+    <div>
+      <form class="card" name="estimate" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="estimate">
+        <p class="sr-only"><label>Don’t fill this out if you’re human: <input name="bot-field" /></label></p>
+        <div class="row cols-2">
+          <p><label>First name<input required name="first_name" autocomplete="given-name" /></label></p>
+          <p><label>Last name<input required name="last_name" autocomplete="family-name" /></label></p>
+        </div>
+        <div class="row cols-2">
+          <p><label>Email<input required type="email" name="email" autocomplete="email" /></label></p>
+          <p><label>Phone<input required type="tel" name="phone" autocomplete="tel" /></label></p>
+        </div>
+        <div class="row cols-2">
+          <p><label>Address<input required name="address" autocomplete="street-address" /></label></p>
+          <p><label>City<input required name="city" autocomplete="address-level2" /></label></p>
+        </div>
+        <div class="row cols-2">
+          <p><label>Property type<select name="property_type"><option>Residential</option><option>Commercial</option></select></label></p>
+          <p><label>Preferred contact<select name="preferred_contact"><option>Phone</option><option>Email</option><option>Text</option></select></label></p>
+        </div>
+        <fieldset style="border:0;padding:0;margin:6px 0 10px">
+          <legend style="font-weight:600;margin-bottom:6px">Which services are you interested in?</legend>
+          <div class="services-list estimate-services" style="columns:2">
+            <label><span>Mowing & Trimming</span><input type="checkbox" name="services" value="Mowing & Trimming"></label>
+            <label><span>Edging</span><input type="checkbox" name="services" value="Edging"></label>
+            <label><span>Fertilization</span><input type="checkbox" name="services" value="Fertilization"></label>
+            <label><span>Weed Control</span><input type="checkbox" name="services" value="Weed Control"></label>
+            <label><span>Core Aeration</span><input type="checkbox" name="services" value="Core Aeration"></label>
+            <label><span>Overseeding</span><input type="checkbox" name="services" value="Overseeding"></label>
+            <label><span>Sod Installation</span><input type="checkbox" name="services" value="Sod Installation"></label>
+            <label><span>Mulch Delivery & Install</span><input type="checkbox" name="services" value="Mulch Delivery & Install"></label>
+            <label><span>Shrub/Hedge Trimming</span><input type="checkbox" name="services" value="Shrub/Hedge Trimming"></label>
+            <label><span>Leaf Cleanup</span><input type="checkbox" name="services" value="Leaf Cleanup"></label>
+            <label><span>Spring Cleanup</span><input type="checkbox" name="services" value="Spring Cleanup"></label>
+            <label><span>Fall Cleanup</span><input type="checkbox" name="services" value="Fall Cleanup"></label>
+            <label><span>Snow Plowing</span><input type="checkbox" name="services" value="Snow Plowing"></label>
+            <label><span>Snow Blowing</span><input type="checkbox" name="services" value="Snow Blowing"></label>
+            <label><span>Walkway Shoveling</span><input type="checkbox" name="services" value="Walkway Shoveling"></label>
+            <label><span>De‑icing / Salting</span><input type="checkbox" name="services" value="De-icing/Salting"></label>
+            <label><span>Ice Management</span><input type="checkbox" name="services" value="Ice Management"></label>
+            <label><span>Commercial Contracts</span><input type="checkbox" name="services" value="Commercial Contracts"></label>
+            <label><span>Seasonal Packages</span><input type="checkbox" name="services" value="Seasonal Packages"></label>
+          </div>
+        </fieldset>
+        <p><label>Tell us more about your property & needs<textarea name="details" placeholder="Lot size, gate widths, hills, pet notes, preferred schedule, winter triggers, etc."></textarea></label></p>
+        <p><button class="btn" type="submit">Send request</button></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div><div class="footer-logo"><img src="assets/logo.png" alt="Thryve logo"></div></div>
+    <div><h3 style="margin:0 0 10px">Get in touch</h3>
+      <p><a href="tel:+15635423877">(563) 542-3877</a><br>
+      <a href="mailto:hello@thryveoutdoorservices.com">hello@thryveoutdoorservices.com</a><br>Dubuque, Iowa</p>
+    </div>
+    <div><h3 style="margin:0 0 10px">Quick links</h3>
+      <p><a href="services.html">Services</a><br>
+      <a href="estimate.html">Free estimate</a><br>
+      <a href="about.html">About</a><br>
+      <a href="testimonials.html">Testimonials</a><br>
+      <a href="contact.html">Contact</a></p>
+    </div>
+    <div><h3 style="margin:0 0 10px">Follow us</h3>
+      <p class="socials"><a href="https://facebook.com/thryveoutdoorservices" target="_blank">FB</a>
+      <a href="https://instagram.com/thryveoutdoorservices" target="_blank">IG</a>
+      <a href="https://g.page/r/COLLECT_GOOGLE_PROFILE" target="_blank">Google</a>
+      <a href="https://yelp.com/biz/thryve-outdoor-services" target="_blank">Yelp</a></p>
+      <p><a href="sitemap.html">Site map</a> • <a href="privacy.html">Privacy</a> • <a href="cookies.html">Cookies</a></p>
+    </div>
+  </div>
+  <div class="container legal">© <span id="year"></span> Thryve Outdoor Services, LLC</div>
+  <script src="script.js"></script>
+</footer>
+
+</body>
+</html>
